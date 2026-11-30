@@ -1,0 +1,14 @@
+{
+  "bfs": {
+    "cost": 30,
+    "expanded": 176
+  },
+  "ucs": {
+    "cost": 30,
+    "expanded": 176
+  },
+  "astar": {
+    "cost": 30,
+    "expanded": 31
+  }
+}

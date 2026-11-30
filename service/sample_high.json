@@ -1,0 +1,9 @@
+{
+  "age": 23,
+  "income": 30000,
+  "loan_amount": 22000,
+  "credit_score": 520,
+  "years_employed": 0.5,
+  "existing_debt": 15000,
+  "region": "south"
+}

@@ -1,0 +1,68 @@
+{
+  "scores": {
+    "2": {
+      "inertia": 2657.9,
+      "silhouette": 0.4754
+    },
+    "3": {
+      "inertia": 962.9,
+      "silhouette": 0.638
+    },
+    "4": {
+      "inertia": 517.7,
+      "silhouette": 0.6681
+    },
+    "5": {
+      "inertia": 387.4,
+      "silhouette": 0.6115
+    },
+    "6": {
+      "inertia": 328.9,
+      "silhouette": 0.5345
+    },
+    "7": {
+      "inertia": 297.1,
+      "silhouette": 0.5087
+    },
+    "8": {
+      "inertia": 270.1,
+      "silhouette": 0.4281
+    }
+  },
+  "best_k": 4,
+  "ari": 0.9933,
+  "profile": [
+    {
+      "cluster": 0,
+      "monthly_spend": 266.0,
+      "visits_per_month": 1.5,
+      "avg_basket": 180.2,
+      "tenure_months": 31.0,
+      "size": 300
+    },
+    {
+      "cluster": 1,
+      "monthly_spend": 70.1,
+      "visits_per_month": 5.9,
+      "avg_basket": 11.9,
+      "tenure_months": 23.9,
+      "size": 299
+    },
+    {
+      "cluster": 2,
+      "monthly_spend": 284.0,
+      "visits_per_month": 8.0,
+      "avg_basket": 35.6,
+      "tenure_months": 59.8,
+      "size": 299
+    },
+    {
+      "cluster": 3,
+      "monthly_spend": 39.2,
+      "visits_per_month": 2.0,
+      "avg_basket": 19.9,
+      "tenure_months": 3.1,
+      "size": 302
+    }
+  ]
+}

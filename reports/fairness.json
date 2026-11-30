@@ -1,0 +1,81 @@
+{
+  "original": {
+    "threshold": 0.13,
+    "test_auc": 0.7614,
+    "test_cost": 557.0,
+    "groups": {
+      "F": {
+        "n": 525,
+        "approval_rate": 0.10666666666666667,
+        "tpr": 0.9517543859649122,
+        "fpr": 0.8484848484848485
+      },
+      "M": {
+        "n": 475,
+        "approval_rate": 0.17894736842105263,
+        "tpr": 0.9705882352941176,
+        "fpr": 0.7377049180327869
+      }
+    },
+    "disparate_impact": 0.5961,
+    "tpr_gap": 0.0188
+  },
+  "fair": {
+    "threshold": 0.16,
+    "test_auc": 0.7597,
+    "test_cost": 552.0,
+    "groups": {
+      "F": {
+        "n": 525,
+        "approval_rate": 0.2019047619047619,
+        "tpr": 0.9166666666666666,
+        "fpr": 0.7070707070707071
+      },
+      "M": {
+        "n": 475,
+        "approval_rate": 0.18526315789473685,
+        "tpr": 0.9705882352941176,
+        "fpr": 0.7278688524590164
+      }
+    },
+    "disparate_impact": 0.9176,
+    "tpr_gap": 0.0539
+  },
+  "importance": [
+    {
+      "feature": "loan_amount",
+      "mean": 0.1145,
+      "std": 0.0107
+    },
+    {
+      "feature": "credit_score",
+      "mean": 0.1014,
+      "std": 0.0085
+    },
+    {
+      "feature": "income",
+      "mean": 0.1002,
+      "std": 0.0104
+    },
+    {
+      "feature": "existing_debt",
+      "mean": 0.0782,
+      "std": 0.0099
+    },
+    {
+      "feature": "years_employed",
+      "mean": 0.0116,
+      "std": 0.003
+    },
+    {
+      "feature": "region",
+      "mean": 0.0031,
+      "std": 0.0019
+    },
+    {
+      "feature": "age",
+      "mean": 0.0023,
+      "std": 0.0019
+    }
+  ]
+}

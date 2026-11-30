@@ -1,0 +1,31 @@
+{
+  "cv_macro_f1": {
+    "naive_bayes": 0.9187,
+    "logreg": 0.932
+  },
+  "selected": "logreg",
+  "test_accuracy": 0.9225,
+  "test_macro_f1": 0.9226,
+  "new_tickets": [
+    {
+      "text": "I was billed twice this month and want a refund",
+      "predicted": "billing",
+      "expected": "billing"
+    },
+    {
+      "text": "The mobile app keeps crashing after the latest update",
+      "predicted": "technical",
+      "expected": "technical"
+    },
+    {
+      "text": "I cannot log in because my password reset email never came",
+      "predicted": "account",
+      "expected": "account"
+    },
+    {
+      "text": "Where is my package? Tracking shows nothing for a week",
+      "predicted": "shipping",
+      "expected": "shipping"
+    }
+  ]
+}

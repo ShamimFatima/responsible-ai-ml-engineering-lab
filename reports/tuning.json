@@ -1,0 +1,11 @@
+{
+  "best_model": "LogisticRegression C=0.1",
+  "cv_auc": 0.78,
+  "test_auc": 0.7614,
+  "baseline_test_auc": 0.7415,
+  "threshold": 0.13,
+  "test_cost_at_0_5": 976.0,
+  "test_cost_at_threshold": 557.0,
+  "recall_at_0_5": 0.5729,
+  "recall_at_threshold": 0.9598
+}
